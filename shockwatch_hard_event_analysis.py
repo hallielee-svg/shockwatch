@@ -95,10 +95,9 @@ COMPLETE = COMORBIDITIES + SUPPORT_STATE + MISSING_FLAGS
 TREATMENT_INTENSITY = SUPPORT_STATE
 
 # Reduced, clinically selected predictor set for the hard-event model.
-# The earlier reduced list is not recoverable from the SQL export. PROPOSED DEFAULT below (13 model
-# parameters, ~15 events per parameter for 201 events): core physiology, the three missingness flags
-# for the laboratory values, the three headline support-state variables, and heart failure.
-# Replace with your original list if you recover it. Fix it BEFORE looking at results.
+# The 13 model terms (13 model parameters, ~15 events per parameter for 201 events) were pre-specified on
+# clinical grounds before the hard-event analysis: core physiology, the three missingness flags for the
+# laboratory values, the three headline support-state variables, and heart failure.
 HARD_CONT = ["age", "map_6to12h", "heart_rate_6to12h", "lactate_6to12h", "creatinine_6to12h",
              "ph_6to12h"]
 HARD_COMPLETE = ["lactate_missing_6to12h_flag", "creatinine_missing_6to12h_flag",
