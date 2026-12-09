@@ -1,0 +1,15 @@
+# Never commit MIMIC-derived patient-level data (PhysioNet data use agreement)
+*.csv
+*.parquet
+*.pkl
+*.xlsx
+hard_event_outputs/
+*_outputs/
+run_log*.json
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# credentials
+*.json.key
+service-account*.json
+.env

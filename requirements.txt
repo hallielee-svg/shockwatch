@@ -1,0 +1,11 @@
+# Analyses were run with Python 3.12. Versions of the libraries used are written to run_log.json by each script.
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+matplotlib
+xgboost
+google-cloud-bigquery
+db-dtypes
+pyarrow
